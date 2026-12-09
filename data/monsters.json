@@ -1,0 +1,18 @@
+{
+  "cellar_rat": {
+    "name": "Giant Cellar Rat",
+    "hp": 10,
+    "armor_class": 11,
+    "damage_die": "1d4",
+    "damage_bonus": 1,
+    "description": "A mangy, oversized rat guarding a spilled grain sack."
+  },
+  "brewmaster_ghoul": {
+    "name": "Cursed Brewmaster",
+    "hp": 26,
+    "armor_class": 13,
+    "damage_die": "1d8",
+    "damage_bonus": 2,
+    "description": "Once the head brewer; now a shadowy guardian of the deepest vault."
+  }
+}
