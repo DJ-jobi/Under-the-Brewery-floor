@@ -9,6 +9,7 @@ from modules.world_io import (
 
 
 def main() -> None:
+    """Run a basic console session preview using loaded world and save data."""
     print("Welcome to Under the Brewery Floor!")
 
     config = load_game_config()
@@ -26,18 +27,17 @@ def main() -> None:
             "event_log": ["Entered the dungeon beneath the brewery."],
         }
 
-    room_text = format_room_description(
+    room_display = format_room_description(
         state["current_node"],
         config["rooms"],
         config["items"],
         config["monsters"],
     )
-    print("\n" + room_text)
+    print("\n" + room_display)
 
     export_path = export_game_session(state)
-    print(f"\nSession summary exported to: {export_path}")
+    print(f"\nAdventure summary written to: {export_path}")
 
 
 if __name__ == "__main__":
     main()
-
