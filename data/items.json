@@ -1,0 +1,20 @@
+{
+  "ale_flask": {
+    "name": "Stale Ale Flask",
+    "type": "consumable",
+    "heal_amount": 5,
+    "description": "Warm, slightly flat ale that restores a little vitality."
+  },
+  "health potion": {
+    "name": "Ruby Health Potion",
+    "type": "consumable",
+    "heal_amount": 10,
+    "description": "A fizzy crimson draught that mends wounds."
+  },
+  "Dagger": {
+    "name": "Brewery Trench Dagger",
+    "type": "weapon",
+    "damage_bonus": 2,
+    "description": "A notched blade balanced for tight cellar corridors."
+  }
+}
