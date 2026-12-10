@@ -9,7 +9,7 @@ from typing import Any
 
 
 # =====================================================================
-# TEAMMATE 1 FUNCTIONS: Inventory, Combat & Character Summary
+# TAVA'S FUNCTIONS: Inventory, Combat & Character Summary
 # =====================================================================
 
 def update_inventory(inventory: list[str], item: str, action: str) -> list[str]:
@@ -41,7 +41,7 @@ def generate_character_summary(player_hp: int, max_hp: int, inventory: list[str]
 
 
 # =====================================================================
-# TEAMMATE 2 FUNCTIONS: File I/O, Config & Save/Export
+# SACHINI'S FUNCTIONS: File I/O, Config & Save/Export
 # =====================================================================
 
 def load_game_config(
@@ -131,7 +131,7 @@ def export_game_session(
 
 
 # =====================================================================
-# YOUR ENGINE FUNCTIONS: UI Bar, Screen Renderer, Input & Story Engine
+# DJ's ENGINE FUNCTIONS: UI Bar, Screen Renderer, Input & Story Engine
 # =====================================================================
 
 def build_hp_bar(player_hp: int, max_hp: int) -> str:
